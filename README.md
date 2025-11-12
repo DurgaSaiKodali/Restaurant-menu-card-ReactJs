@@ -40,31 +40,60 @@ Instead, it will copy all the configuration files and the transitive dependencie
 You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
 ## Learn More
+A simple and elegant React.js application that displays a South Indian restaurant menu using functional components and React Hooks.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 🚀 Features
+- Built using **React.js** and **Hooks**
+- Displays food items with images, names, and prices
+- Responsive design
+- Clean and minimal UI
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🛠️ Technologies Used
+- React.js
+- CSS
+- JavaScript (ES6)
+- HTML5
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 📸 Preview
+(Add a screenshot here if you want — for example, `/public/screenshot.png`)
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 👨‍💻 Developer
+**Developed by:** Durga Sai Kodali  
+**GitHub:** [github.com/DurgaSaiKodali](https://github.com/DurgaSaiKodali)
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 🏁 How to Run
+```bash
+npm install
+npm start
+Then open your browser at:
+👉 http://localhost:3000
 
-### Deployment
+yaml
+Copy code
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+---
 
-### `npm run build` fails to minify
+You can add this file as:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+1. In VS Code → right-click your project → **New File** → name it `README.md`
+2. Paste the above content
+3. Customize your name, screenshot, and description
+4. Save it
+5. Commit and push again:
+   ```bash
+   git add README.md
+   git commit -m "Added README with developer info"
+   git push
+
+
+Durga Sai
